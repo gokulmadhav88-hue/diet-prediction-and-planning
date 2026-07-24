@@ -1,0 +1,47 @@
+[2026-03-27 08:02:00] ============================================================
+[2026-03-27 08:02:00] AI DIET SYSTEM — RETRAINING STARTED
+[2026-03-27 08:02:00] ============================================================
+[2026-03-27 08:02:00] Loading datasets...
+[2026-03-27 08:02:00] Food: (932, 26) | TrainUsers: (6473, 28) | AppUsers: (7, 29) | Ratings: (969722, 3)
+[2026-03-27 08:02:00] Cleaning food dataset...
+[2026-03-27 08:02:00] Food cleaned: 932 rows
+[2026-03-27 08:02:00] Merging training and app users...
+[2026-03-27 08:02:00] Combined users: 6480
+[2026-03-27 08:02:00] Detecting new users not in ratings matrix...
+[2026-03-27 08:02:00] New users: 7
+[2026-03-27 08:02:00] Generating ratings for 7 new users...
+[2026-03-27 08:02:00]   Rating progress: 0/7
+[2026-03-27 08:02:00] Generated 6524 ratings
+[2026-03-27 08:02:00] Updating ratings matrix...
+[2026-03-27 08:02:01] Ratings matrix: 976246 rows
+[2026-03-27 08:02:01] Building user-item matrix...
+[2026-03-27 08:02:01] User-item matrix: (6480, 932)
+[2026-03-27 08:02:01] Training KMeans clustering model...
+[2026-03-27 08:02:02] KMeans inertia: 18061.73
+[2026-03-27 08:02:02] KMeans + scaler saved.
+[2026-03-27 08:02:02] Training SVD recommender model...
+[2026-03-27 08:02:02] SVD explained variance: 0.962 (50 components)
+[2026-03-27 08:02:02] SVD model saved.
+[2026-03-27 08:02:02] Training LDA dimensionality reduction model...
+[2026-03-27 08:02:02] LDA model saved (components: 2).
+[2026-03-27 08:02:02] Building ensemble training data...
+[2026-03-27 08:02:05] Ensemble training data: X=(45360, 9), y=(45360,)
+[2026-03-27 08:02:05] Training AdaBoost regressor...
+[2026-03-27 08:02:12] AdaBoost CV R²: 0.5629 ± 0.0074
+[2026-03-27 08:02:12] AdaBoost model saved.
+[2026-03-27 08:02:12] Training XGBoost regressor...
+[2026-03-27 08:02:14] XGBoost model saved.
+[2026-03-27 08:02:14] Training GradientBoosting regressor...
+[2026-03-27 08:02:21] GradBoost CV R²: 0.5893 ± 0.0107
+[2026-03-27 08:02:21] GradientBoost model saved.
+[2026-03-27 08:02:21] ============================================================
+[2026-03-27 08:02:21] RETRAINING COMPLETED SUCCESSFULLY
+[2026-03-27 08:02:21] ============================================================
+[2026-03-27 08:02:21] Users in training set : 6480
+[2026-03-27 08:02:21] Foods available       : 932
+[2026-03-27 08:02:21] Ratings in matrix     : 976246
+[2026-03-27 08:02:21] User-item matrix      : (6480, 932)
+[2026-03-27 08:02:21] Ensemble pairs        : 45360
+[2026-03-27 08:02:21] XGBoost available     : True
+[2026-03-27 08:02:21] Training time         : 20.8s
+[2026-03-27 08:02:21] ============================================================

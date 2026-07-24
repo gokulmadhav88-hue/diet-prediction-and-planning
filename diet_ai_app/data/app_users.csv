@@ -1,0 +1,9 @@
+user_id,age,gender,pregnancy_status,BMI,glucose,hba1c,cholesterol,diabetes_flag,hypertension_flag,activity_level,weight_goal,vegetarian,vegan,nut_allergy,dairy_allergy,gluten_allergy,seafood_allergy,created_at,height_m,estimated_weight,BMR,TDEE,target_calories,high_cholesterol_flag,obese_flag,prediabetes_flag,high_glucose_flag,cluster_id
+10001,20,0,0,22.0,88.0,4.0,50.0,0,0,medium,loss,0,0,0,0,0,0,2026-03-28,,,,,,,,,,
+10002,20,0,0,22.0,80.0,4.0,60.0,0,0,medium,gain,0,0,0,0,0,0,2026-03-28,,,,,,,,,,
+10003,20,0,0,22.0,90.0,5.5,180.0,0,0,medium,maintain,0,0,0,0,0,0,2026-03-28,,,,,,,,,,
+10004,20,0,0,22.0,90.0,5.5,180.0,0,0,medium,maintain,0,0,0,0,0,0,2026-03-29,,,,,,,,,,
+10005,20,0,0,22.0,90.0,5.5,180.0,0,0,medium,maintain,0,0,0,0,0,0,2026-03-29,,,,,,,,,,
+10006,20,0,0,22.0,75.0,4.0,180.0,0,0,medium,maintain,0,0,0,0,0,0,2026-03-30,,,,,,,,,,
+10007,20,0,0,22.0,90.0,5.5,180.0,0,0,medium,gain,0,0,0,0,0,0,2026-04-04,,,,,,,,,,
+10008,20,0,0,22.0,90.0,5.5,180.0,0,0,medium,gain,0,0,0,0,0,0,2026-05-22,,,,,,,,,,
